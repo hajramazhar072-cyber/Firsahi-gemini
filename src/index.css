@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Webkit Text Stroke Outline Styles for Bold Typography Theme */
+@utility text-outline {
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.4);
+  color: transparent;
+}
+
+@utility text-outline-active {
+  -webkit-text-stroke: 1.5px #a3e635; /* Kinetic Lime */
+  color: transparent;
+}
+
+@utility shadow-flat-sm {
+  box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+}
+
+@utility shadow-flat-md {
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+@utility shadow-flat-lg {
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+}
+
+@utility shadow-flat-lime {
+  box-shadow: 4px 4px 0px 0px #a3e635;
+}
+
+@utility shadow-flat-indigo {
+  box-shadow: 4px 4px 0px 0px #6366f1;
+}
+
+@utility shadow-flat-rose {
+  box-shadow: 4px 4px 0px 0px #f43f5e;
+}
+
+/* Custom scrollbar for chat feeds and tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(163, 230, 53, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(163, 230, 53, 0.3);
+}
+

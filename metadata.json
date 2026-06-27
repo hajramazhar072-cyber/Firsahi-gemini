@@ -1,0 +1,6 @@
+{
+  "name": "Firsahi LMS",
+  "description": "A highly polished role-based Learning Management System (LMS) with AI-powered document processing, private Q&A, and real-time chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
